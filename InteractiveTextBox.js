@@ -84,7 +84,7 @@ function InteractiveTextBox(textBoxID, autoCompleteContainerID, options) {
 			}
 		}
 		else {
-			itemArray[0] = AJAX.ERROR[AJAX.ERROR.length - 1].MESSAGE;
+			itemArray[0] = AJAX.CODE;
 			AJAX.ERRORS = true;
 		}
 		ac.classList.add('hidden');
