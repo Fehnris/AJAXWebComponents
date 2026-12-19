@@ -33,7 +33,7 @@ function InteractiveTextBox(textBoxID, autoCompleteContainerID, options) {
 			timer = setTimeout( function() {
 				timer = null;
 				if(that.properties["dataSource"] == "AJAX") {
-					that.properties["AMCAPI"].call(that.properties["AMCREF"], { 'URL' : that.properties["AJAXURL"], 'QUERY' : strVal, 'METHOD' : "GET" }, that.populateAutoComplete, that); // { 'URL' : that.properties["AJAXURL"], 'QUERY' : strVal }, this.populateAutoComplete
+					that.properties["AMCAPI"].call(that.properties["AMCREF"], { 'URL' : that.properties["AJAXURL"], 'QUERY' : strVal, 'METHOD' : that.properties["AJAXFetchMethod"] }, that.populateAutoComplete, that); // { 'URL' : that.properties["AJAXURL"], 'QUERY' : strVal }, this.populateAutoComplete
 				}
 				else if(that.properties["dataSource"] == "ARRAY") { that.getStringMatches(strVal); }
 			}, that.properties["searchDelay"] );
