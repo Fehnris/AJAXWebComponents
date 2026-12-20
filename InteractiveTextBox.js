@@ -22,12 +22,12 @@ function InteractiveTextBox(textBoxID, autoCompleteContainerID, options) {
 		tb.onblur = function() {
 			if(this.value == "") {
 				this.value = that.properties['defaultValue'];
-
 			}
 		};
 		var timer = null;
 		tb.onkeyup = function() {
 			if(this.value == "") {
+				ac.innerHTML == "";
 				return;
 			}
 			var strVal = this.value;
