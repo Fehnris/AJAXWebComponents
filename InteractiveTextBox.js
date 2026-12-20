@@ -27,7 +27,7 @@ function InteractiveTextBox(textBoxID, autoCompleteContainerID, options) {
 		tb.onkeyup = function() {
 			if(this.value == "") {
 				let ac = document.getElementById(that.properties['autoCompleteContainerID']);
-				ac.innerHTML == "";
+				ac.innerHTML = "";
 				return;
 			}
 			var strVal = this.value;
