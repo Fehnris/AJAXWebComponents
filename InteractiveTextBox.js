@@ -13,7 +13,6 @@ function InteractiveTextBox(textBoxID, autoCompleteContainerID, options) {
 	
 	function addEvents() {
 		let tb = document.getElementById(that.properties['textBoxID']);
-		let ac = document.getElementById(that.properties['autoCompleteContainerID']);
 		tb.onfocus = function() {
 			if(this.value == that.properties['defaultValue']) {
 				this.value = "";
@@ -27,6 +26,7 @@ function InteractiveTextBox(textBoxID, autoCompleteContainerID, options) {
 		var timer = null;
 		tb.onkeyup = function() {
 			if(this.value == "") {
+				let ac = document.getElementById(that.properties['autoCompleteContainerID']);
 				ac.innerHTML == "";
 				return;
 			}
